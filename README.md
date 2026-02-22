@@ -25,8 +25,8 @@ A simple Password Manager built using Java that allows users to store and manage
 password-manager/
 │
 ├── src/
-│   ├── Main.java
 │   ├── Credential.java
+│   ├── Main.java
 │   └── PasswordManager.java
 │
 └── README.md
